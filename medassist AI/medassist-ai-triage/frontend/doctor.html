@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MedAssist AI – Doctor Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="./assets/medassist.svg" />
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <header class="p-4 bg-white shadow sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <img src="./assets/medassist.svg" class="w-8 h-8" alt="MedAssist">
+        <h1 class="text-xl font-bold">MedAssist AI</h1>
+      </div>
+      <nav class="flex gap-4">
+        <a href="./index.html" class="font-medium">Triage</a>
+        <a href="./patient.html" class="font-medium">Patient Login</a>
+        <a href="./doctor.html" class="font-medium underline">Doctor Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <div class="bg-white p-6 rounded-2xl shadow">
+      <h2 class="text-2xl font-semibold mb-2">Phase 3 – Doctor Authentication</h2>
+      <p class="text-sm text-gray-600 mb-4">Demo fingerprint ID: <b>DOCFP001</b></p>
+
+      <form id="doctorLoginForm" class="flex gap-3">
+        <input name="fingerprintId" class="border rounded-xl p-3 flex-1" placeholder="Enter fingerprint ID (demo)"/>
+        <button class="px-5 py-3 rounded-2xl shadow bg-indigo-600 text-white font-semibold" type="submit">Login</button>
+      </form>
+
+      <div id="doctorInfo" class="hidden mt-4 bg-gray-50 border rounded-2xl p-4"></div>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow mt-6">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-xl font-semibold">Prioritized Queue</h3>
+        <button id="refreshQueue" class="px-4 py-2 rounded-xl bg-gray-900 text-white">Refresh</button>
+      </div>
+      <div id="queueList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div class="mt-6">
+        <h4 class="font-semibold mb-2">Nearby Clinics (if unavailable)</h4>
+        <ul id="clinics" class="list-disc pl-6 text-sm"></ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/doctor.js"></script>
+</body>
+</html>

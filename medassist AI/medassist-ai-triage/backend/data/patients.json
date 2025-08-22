@@ -1,0 +1,42 @@
+[
+  {
+    "id": "P001",
+    "name": "Ravi Kumar",
+    "age": 45,
+    "sex": "M",
+    "allergies": [
+      "Penicillin"
+    ],
+    "biometrics": {
+      "fingerprint": "FP123",
+      "face": "FACE123",
+      "iris": "IRIS123"
+    },
+    "history": [
+      {
+        "date": "2025-07-10",
+        "diagnosis": "Hypertension",
+        "prescription": "Amlodipine 5mg"
+      }
+    ]
+  },
+  {
+    "id": "P002",
+    "name": "Lakshmi Priya",
+    "age": 32,
+    "sex": "F",
+    "allergies": [],
+    "biometrics": {
+      "fingerprint": "FP456",
+      "face": "FACE456",
+      "iris": "IRIS456"
+    },
+    "history": [
+      {
+        "date": "2025-05-21",
+        "diagnosis": "Migraine",
+        "prescription": "Sumatriptan"
+      }
+    ]
+  }
+]
